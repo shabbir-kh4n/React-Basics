@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-color: black;
+    
+}
+
+.main {
+    background-image: url(assets/img/bg.jpeg);
+    height: 100vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: 100vw;
+    position: relative;
+    
+}
+
+.main .box {
+    height: 100vh;
+    width: 100%;
+    opacity: 0.7;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    display: flex;
+    max-width: 80vw;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+    padding-top: 2vh;
+}
+
+nav img {
+
+    width: 9.25rem;
+    height: 2.5rem;
+    color: rgb(229, 9, 20);
+    fill: currentColor;
+    display: block;
+    position: relative;
+    z-index: 2;
+}
+
+nav button {
+    position: relative;
+    z-index: 2;
+}
+
+.hero {
+    height: cal(100vh - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 5;
+    font-family: "Martel sans", sans-serif;
+    gap: 10px;
+    padding:0 30px;
+    top: 18vh;
+    width: 50vw;
+    margin: auto;
+}
+.hero> :first-child {
+    font-family: "Poppins", sans-serif;
+    font-size: 3.5rem;
+    font-weight: 999;
+    text-align: center;
+    width: 36vw;
+    line-height: 4.5rem;
+}
+.hero> :nth-child(2) {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        
+        text-align: center;
+}
+
+.hero> :nth-child(3) {
+        font-size: 1rem;
+        font-weight: 500;
+        text-align: center;
+}
+
+
+.separation{
+    width: 100%;
+    box-sizing: border-box;
+    height: 18vh;
+    display: flex;
+    position: absolute;
+    top: 695px;
+    right: 10vw;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    margin-top: -.25rem;
+    background: linear-gradient(to right, rgba(33, 13, 22, 1) 16%, rgba(184, 40, 105, 1), rgba(229, 9, 20, 1), rgba(184, 40, 105, 1), rgba(33, 13, 22, 1) 84%);
+
+        align-items: center;
+    border: solid .25rem transparent;
+    border-top-left-radius: 60% 50%;
+    border-top-right-radius: 60% 50%
+
+}
+
+.cover{
+    width: 100%;
+    box-sizing: border-box;
+    height: 20vh;
+    margin: 0;
+    display: flex;
+    position: absolute;
+    top: 696px;;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+
+    align-items: center;
+    border-top-left-radius: 60% 42%;
+    border-top-right-radius: 60% 42%;
+    box-shadow: 0 -1px 0 rgba(77, 69, 69, 0.1);
+    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+}
+
+.btn, input{
+    padding: 0px 0px;
+    font-weight: 200;
+    background-color: white;
+    border: 1px solid rgb(119, 119, 119);
+    width: 7vw;
+    height: 4.5vh;
+    font-size: 18px;
+    background-color: transparent;
+    border-radius: 4px;
+    color: white;
+    font-style: normal;
+}
+.btn-red-sn{
+    margin-left: 5px;
+    background-color: red;
+    border: none;
+    width: 4.5vw;
+    text-align: center;
+    font-size: 12px;
+}
+.btn-red{
+    background-color: red;
+    border: none;
+    width: 15vw;
+    height: 7.5vh;
+    font-size: 25px;
+    font-weight: 400;
+    padding-right:40px;
+}
+
+input{
+    width: 25vw;
+    height: 7.5vh;
+    font-size: 15px;
+    margin-right: 5px;
+    color: rgb(255, 255, 255);
+    background-color: rgba(49, 49, 49, 0.4);
+    caret-color: rgb(255, 255, 255);
+}
+
